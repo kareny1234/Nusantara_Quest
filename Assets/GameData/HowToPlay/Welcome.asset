@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e2376adc945a4802ab947dc48bc02dc, type: 3}
+  m_Name: Welcome
+  m_EditorClassIdentifier: Assembly-CSharp::Sc_conversation
+  dialogueLines:
+  - speakerName: NusantaraQuest
+    sentence: Selamat datang di Nusantara Quest! Sebuah permainan pos di mana kalian
+      akan diminta membantu Nigie, seorang anak bangsa dengan nasionalisme tinggi
+      yang mencoba menyelamatkan Sang Saka Merah Putih yang dicuri.
+  - speakerName: NusantaraQuest
+    sentence: Tujuanmu di sini adalah menemukan Sang Saka Merah Putih yang dicuri,
+      dengan melalui pos-pos sesuai petunjuk yang kamu dapat di awal! Gunakan WASD
+      untuk movement karakter. Kamera akan mengikuti pergerakanmu secara otomatis,
+      dan kamu bisa atur jaraknya dengan scroll mouse button! Cobalah arahkan Nigie
+      ke kubus merah!
+  - speakerName: NusantaraQuest
+    sentence: Apakah kamu sudah paham? Kerja bagus! Kamu sudah mengetahui cara bermain
+      dan tujuan kamu di sini! Selamat mencoba instruksi selanjutnya!
+  freezePlayerMovement: 1
